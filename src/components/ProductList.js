@@ -12,11 +12,16 @@ function ProductList() {
 
     const handleDelete = async (id) => {
         if (window.confirm("Bạn có chắc chắn muốn xóa sản phẩm này?")) {
-            await api.delete(`/products/${id}`);
-            setProducts(products.filter(p => p.id !== id));
+            try {
+                await api.delete(`/products/${id}`);
+                setProducts(products.filter((p) => p.id !== id));
+                alert("Xóa sản phẩm thành công!");
+            } catch (err) {
+                console.error(err);
+                alert("Có lỗi xảy ra khi xóa. Vui lòng thử lại.");
+            }
         }
     };
-
     return (
         <div>
             <h3>Danh sách sản phẩm</h3>
