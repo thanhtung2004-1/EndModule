@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "IPhone 12",
+      "price": "20000000",
+      "description": "Iphone 12 mới 100%"
+    },
+    {
+      "id": "2",
+      "title": "IPhone 11",
+      "price": "15000000",
+      "description": "Iphone 11 mới 99%"
+    },
+    {
+      "id": "3",
+      "title": "Samsung Note 9",
+      "price": "18000000",
+      "description": "Điện thoại mới nhất của Samsung"
+    },
+    {
+      "title": "Laptop Dell",
+      "price": "28999999",
+      "description": "Laptop chính hãng",
+      "id": "c265"
+    }
+  ]
+}
